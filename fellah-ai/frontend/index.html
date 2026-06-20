@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fellah-AI - Conseiller Agricole Marocain Intelligent</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit & Arabic Font (Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Sidebar: Weather & Smart Widgets -->
+        <aside class="sidebar glass">
+            <div class="logo-area">
+                <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                <div>
+                    <h1>Fellah-AI</h1>
+                    <p class="subtitle">الـمـسـتـشـار الـفـلاحـي الـذكـي</p>
+                </div>
+            </div>
+            
+            <!-- Weather Widget -->
+            <div class="widget-section">
+                <h3 class="section-title"><i class="fa-solid fa-cloud-sun-rain"></i> Agrométéo Maroc</h3>
+                <div class="city-selector-wrapper">
+                    <select id="city-select" class="glass-input">
+                        <option value="meknes" selected>Meknès (Saïss)</option>
+                        <option value="agadir">Agadir (Souss-Massa)</option>
+                        <option value="kenitra">Kénitra (Gharb)</option>
+                        <option value="marrakech">Marrakech (Haouz)</option>
+                        <option value="berkane">Berkane (Moulouya)</option>
+                        <option value="beni_mellal">Béni Mellal (Tadla)</option>
+                    </select>
+                </div>
+                
+                <div id="weather-card" class="weather-card glass-inner loading">
+                    <div class="weather-header">
+                        <span id="weather-city" class="city-name">-</span>
+                        <span id="weather-condition" class="weather-desc">-</span>
+                    </div>
+                    <div class="weather-body">
+                        <div class="temp-display"><span id="weather-temp">-</span>°C</div>
+                        <div class="weather-metrics">
+                            <div><i class="fa-solid fa-droplet"></i> Hum : <span id="weather-humidity">-</span>%</div>
+                            <div><i class="fa-solid fa-wind"></i> Vent : <span id="weather-wind">-</span> km/h</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agricultural Advice Widget -->
+            <div class="widget-section scrollable-widget">
+                <h3 class="section-title"><i class="fa-solid fa-lightbulb"></i> Conseils du Jour</h3>
+                <div id="weather-advice-list" class="advice-list">
+                    <p class="empty-advice">Sélectionnez une ville pour charger les conseils.</p>
+                </div>
+            </div>
+            
+            <!-- Crop Info Sidebar Footer -->
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="dot pulse-green"></span>
+                    <span>RAG & Gemini Connectés</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="main-content">
+            
+            <!-- Upper Navbar -->
+            <header class="app-header glass">
+                <div class="header-info">
+                    <h2>Tableau de Bord & Assistant</h2>
+                    <p class="description">Conseils spécialisés, subventions et diagnostic de maladies</p>
+                </div>
+                
+                <div class="header-actions">
+                    <!-- Language Selection -->
+                    <div class="lang-selector glass">
+                        <button class="lang-btn active" data-lang="fr">FR</button>
+                        <button class="lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn" data-lang="darija">داريجة</button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Chat Messages Container -->
+            <div class="chat-container glass">
+                <div id="chat-messages" class="chat-messages">
+                    <!-- Welcome Message -->
+                    <div class="message system-message">
+                        <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                        <div class="message-content">
+                            <h3>Marhaban bikoum ! Bienvenue sur Fellah-AI 🇲🇦</h3>
+                            <p>Je suis votre assistant agronome intelligent spécialisé dans l'agriculture marocaine. Je peux vous aider à :</p>
+                            <ul>
+                                <li>Optimiser votre **irrigation localisée** (goutte-à-goutte) et économiser l'eau.</li>
+                                <li>Diagnostiquer des maladies des plantes (téléversez une photo avec l'icône de caméra 📷).</li>
+                                <li>Connaître les subventions du programme **Génération Green 2020-2030**.</li>
+                                <li>Suivre les conseils agrométéo selon votre région.</li>
+                            </ul>
+                            <p class="darija-note">Bghiti thdr b Darija? Klick 3la "داريجة" lfoq aw ktb b darija direct!</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- In-Chat Image Preview -->
+                <div id="image-preview-container" class="image-preview-container hidden">
+                    <div class="preview-wrapper">
+                        <img id="image-preview" src="" alt="Aperçu plante">
+                        <button id="cancel-image-btn" class="cancel-btn"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <span class="preview-text">Image prête pour analyse diagnostic phytosanitaire</span>
+                </div>
+
+                <!-- Suggested prompts -->
+                <div class="suggestions-container">
+                    <button class="suggest-btn">🌾 Subvention goutte-à-goutte ?</button>
+                    <button class="suggest-btn">🫒 Maladie Oeil de Paon Olivier</button>
+                    <button class="suggest-btn">🍊 Calendrier agrumes Souss</button>
+                    <button class="suggest-btn">🛡️ Stratégie Génération Green</button>
+                </div>
+
+                <!-- Chat Input Form -->
+                <form id="chat-form" class="chat-form-area">
+                    <div class="input-wrapper glass-inner">
+                        <!-- Image Upload Button -->
+                        <label for="image-upload" class="icon-btn" title="Ajouter une photo de plante malade">
+                            <i class="fa-solid fa-camera"></i>
+                            <input type="file" id="image-upload" accept="image/*" style="display: none;">
+                        </label>
+                        
+                        <!-- Text Input -->
+                        <input type="text" id="chat-input" placeholder="Posez votre question sur l'agriculture marocaine..." autocomplete="off">
+                        
+                        <!-- Audio/Voice Input Mock Button -->
+                        <button type="button" id="voice-btn" class="icon-btn" title="Parler (dictée vocale)">
+                            <i class="fa-solid fa-microphone"></i>
+                        </button>
+                        
+                        <!-- Submit Button -->
+                        <button type="submit" id="send-btn" class="send-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+        </main>
+        
+    </div>
+    
+    <!-- Toast for Notifications -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

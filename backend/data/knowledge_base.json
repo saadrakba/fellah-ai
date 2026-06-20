@@ -1,0 +1,50 @@
+[
+  {
+    "id": "olivier_irrigation_secheresse",
+    "title": "Gestion de l'irrigation de l'olivier en période de sécheresse au Maroc",
+    "crop": "Olivier",
+    "category": "Irrigation",
+    "content": "L'olivier est adapté au climat semi-aride marocain, mais le stress hydrique réduit fortement le rendement. En cas de sécheresse (comme constaté ces dernières années avec le manque de pluie), l'irrigation goutte-à-goutte doit être ciblée. Les phases critiques sont : 1. Le débourrement et la floraison (mars-avril). 2. Le durcissement du noyau (juillet-août). 3. Le grossissement du fruit (septembre). Un olivier adulte nécessite environ 100 à 150 litres d'eau par semaine pendant ces périodes sèches. L'utilisation de paillage organique au pied des arbres limite l'évaporation.",
+    "tags": ["olivier", "irrigation", "sécheresse", "goutte-à-goutte", "eau"]
+  },
+  {
+    "id": "olivier_mouche_olivier",
+    "title": "Lutte contre la mouche de l'olivier (Bactrocera oleae) au Maroc",
+    "crop": "Olivier",
+    "category": "Ravageurs",
+    "content": "La mouche de l'olivier est le ravageur le plus destructeur au Maroc. Les larves creusent des galeries dans les fruits, provoquant leur chute et altérant la qualité de l'huile (acidité élevée). Lutte préventive : Installation de pièges chromatiques jaunes englués ou de pièges à phéromones dès le mois de juin pour surveiller les vols. Lutte biologique : Traitement avec de l'argile kaolin (barrière minérale de 3-5 kg/hl) pour empêcher la ponte. Lutte chimique : En cas de forte infestation (plus de 10% de fruits piqués), traitement avec des insecticides homologués par l'ONSSA, comme le deltaméthrine, en respectant les délais avant récolte (DAR).",
+    "tags": ["olivier", "mouche", "ravageur", "parasite", "onssa"]
+  },
+  {
+    "id": "tomate_tuta_absoluta",
+    "title": "Gestion de la mineuse de la tomate (Tuta absoluta) dans le Souss-Massa",
+    "crop": "Tomate",
+    "category": "Ravageurs",
+    "content": "Tuta absoluta est le fléau majeur des cultures de tomate sous serre au Maroc, particulièrement dans la région du Souss-Massa. La larve mine les feuilles et pénètre dans les fruits. Lutte intégrée : 1. Étanchéité absolue des serres avec des filets insect-proof (mesh 50). 2. Piégeage de détection et de masse (pièges à phéromones sexuelles type delta ou phéromones noires à eau). 3. Lutte biologique : Lâchers du prédateur indigène Nesidiocoris tenuis (punaise utile) ou de Trichogrammes. 4. Lutte chimique : Utilisation de molécules sélectives homologuées ONSSA (ex: spinosad ou chlorantraniliprole) en rotation pour éviter les résistances.",
+    "tags": ["tomate", "tuta absoluta", "serre", "souss-massa", "insect-proof"]
+  },
+  {
+    "id": "agrumes_carence_azote_fer",
+    "title": "Gestion des carences en fer et azote chez les agrumes au Maroc",
+    "crop": "Agrumes",
+    "category": "Fertilisation",
+    "content": "Dans les plaines du Gharb et du Tadla, les agrumes (orangers, clémentiniers) souffrent fréquemment de chlorose ferrique (carence en fer) due à des sols calcaires qui bloquent l'assimilation du fer. Symptômes : Jaunissement des jeunes feuilles alors que les nervures restent vertes. Traitement : Apport de chélates de fer (Fe-EDDHA) par fertirrigation au printemps (20-50g par arbre selon l'âge). La carence en azote se manifeste par un jaunissement uniforme des feuilles âgées et une baisse de vigueur. Apporter des engrais azotés fractionnés (urée, nitrate d'ammonium) au démarrage de la végétation en février/mars.",
+    "tags": ["agrumes", "orange", "clémentine", "chlorose", "fer", "azote", "fertilisation"]
+  },
+  {
+    "id": "calendrier_semis_maraichage_saiss",
+    "title": "Calendrier de semis et plantation du maraîchage dans la plaine du Saïss",
+    "crop": "Maraîchage",
+    "category": "Calendrier",
+    "content": "La plaine du Saïss (Fès-Meknès) bénéficie d'un climat continental propice au maraîchage. Calendrier recommandé : 1. Oignon : Semis en pépinière d'octobre à décembre, repiquage en plein champ de janvier à mars. Récolte en juillet/août. 2. Pomme de terre : Plantation de saison en février-mars, récolte en juin. Plantation d'arrière-saison en août-septembre, récolte en décembre/janvier. 3. Tomate de plein champ : Semis en pépinière chaude en janvier/février, repiquage en avril après les gelées tardives. L'irrigation doit être renforcée à partir de mai.",
+    "tags": ["saïss", "oignon", "pomme de terre", "tomate", "semis", "calendrier", "meknès"]
+  },
+  {
+    "id": "palmier_dattier_charancon_rouge",
+    "title": "Alerte nationale : Lutte contre le Charançon Rouge du Palmier au Maroc",
+    "crop": "Palmier dattier",
+    "category": "Alerte ONSSA",
+    "content": "Le charançon rouge (Rhynchophorus ferrugineus) menace les palmeraies marocaines (notamment à Figuig, Errachidia et Marrakech). C'est un ravageur de quarantaine sous surveillance ONSSA étroite. Les larves dévorent le tronc (stipe) de l'intérieur, provoquant la mort rapide du palmier. Symptômes : Affaissement de la couronne de palmes, odeur de fermentation, sciure à la base des palmes. Mesures obligatoires : Déclaration immédiate à l'ONSSA en cas de suspicion. Traitement par injection de tronc (benzoate d'émamectine) et douche de la couronne. Interdiction stricte de déplacer les palmiers sans certificat sanitaire.",
+    "tags": ["palmier", "dattier", "charançon", "onssa", "alerte", "ravageur"]
+  }
+]
